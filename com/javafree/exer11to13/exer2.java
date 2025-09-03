@@ -11,5 +11,4 @@ public class exer2 {
             System.out.println("O número informado foi: "+ seuNumero);
 
     }
-
 }
