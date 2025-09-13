@@ -10,5 +10,6 @@ public class exer2 {
             String seuNumero =scan.nextLine();
             System.out.println("O número informado foi: "+ seuNumero);
 
+        scan.close();
     }
 }
